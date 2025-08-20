@@ -1,0 +1,6 @@
+[
+	{ "slug": "web", "name": "Web" },
+	{ "slug": "mobile", "name": "Mobile" },
+	{ "slug": "cloud", "name": "Cloud" },
+	{ "slug": "data", "name": "Data" }
+] 
